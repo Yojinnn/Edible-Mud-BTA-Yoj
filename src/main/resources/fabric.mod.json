@@ -1,11 +1,11 @@
 {
 	"schemaVersion": 1,
-	"id": "examplemod",
+	"id": "ediblemud",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This mod aims to help new BTA modders.",
+	"name": "Edible Mud",
+	"description": "Adds mud which you can eat.",
 	"authors": [
-		"Turnip Labs"
+		"camoweed_"
 	],
 	"contact": {
 		"homepage": "",
@@ -16,23 +16,30 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"turniplabs.examplemod.ExampleMod"
+			"camoweed.ediblemud.EdibleMud"
 		],
 		"beforeGameStart": [
-			"turniplabs.examplemod.ExampleMod"
+			"camoweed.ediblemud.EdibleMud"
 		],
 		"afterGameStart": [
-			"turniplabs.examplemod.ExampleMod"
+			"camoweed.ediblemud.EdibleMud"
 		],
 		"recipesReady": [
-			"turniplabs.examplemod.ExampleMod"
+			"camoweed.ediblemud.Recipes"
+		],
+		"initModels": [
+          "camoweed.ediblemud.Models"
+		],
+		"onInitialize": [
+			"camoweed.ediblemud.EdibleMud"
 		]
 	},
 	"mixins": [
-		"examplemod.mixins.json"
+		"ediblemud.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=${fabricloader}",
+		"halplibe": ">=${halplibe}",
 		"minecraft": "*",
 		"java": ">=${java}"
 	},
